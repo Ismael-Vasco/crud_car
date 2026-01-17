@@ -1,0 +1,162 @@
+{
+  "popular": [
+    {
+      "name": "Koenigsegg",
+      "type": "Sport",
+      "img": "./assets/cars/car_koenigsegg.png",
+      "gas": "90L",
+      "steering": "Manual",
+      "capacity": "2 People",
+      "price": "$99.00/",
+      "day": "day",
+      "discount": null,
+      "heart": true,
+      "id": "125a"
+    },
+    {
+      "name": "Nissan GT-R",
+      "type": "Sport",
+      "img": "./assets/cars/car_nissangt-r.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "2 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": "$100.00",
+      "heart": true,
+      "id": "f284"
+    },
+    {
+      "name": "Rolls-Royce",
+      "type": "Sedan",
+      "img": "./assets/cars/car_rolls-royce.png",
+      "gas": "70L",
+      "steering": "Manual",
+      "capacity": "4 People",
+      "price": "$96.00/",
+      "day": "day",
+      "discount": null,
+      "heart": true,
+      "id": "f14b"
+    },
+    {
+      "name": "Nissan GT-R",
+      "type": "Sport",
+      "img": "./assets/cars/car_nissangt-r.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "2 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": "$100.00",
+      "heart": true,
+      "id": "0e2c"
+    }
+  ],
+  "recomendation": [
+    {
+      "name": "All New Rush",
+      "type": "SUV",
+      "img": "./assets/cars/car_all_new_rush.png",
+      "gas": "70L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$72.00/",
+      "day": "day",
+      "discount": "$80.00",
+      "heart": false,
+      "id": "c43f"
+    },
+    {
+      "name": "CR-V",
+      "type": "SUV",
+      "img": "./assets/cars/car_cr-v.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "c00d"
+    },
+    {
+      "name": "All New Terios",
+      "type": "SUV",
+      "img": "./assets/cars/car_all_new_terios.png",
+      "gas": "90L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$74.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "14e7"
+    },
+    {
+      "name": "CR-V",
+      "type": "SUV",
+      "img": "./assets/cars/car_cr-v_black.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "59ce"
+    },
+    {
+      "name": "MG ZX Exclusive",
+      "type": "Hatchback",
+      "img": "./assets/cars/car_mg_zx_exclusive.png",
+      "gas": "70L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$76.00/",
+      "day": "day",
+      "discount": "$80.00",
+      "heart": false,
+      "id": "4453"
+    },
+    {
+      "name": "New MG ZS",
+      "type": "SUV",
+      "img": "./assets/cars/car_new_mg_zs.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "50fd"
+    },
+    {
+      "name": "MG ZX Excite",
+      "type": "Hatchback",
+      "img": "./assets/cars/car_mg_zx_excite.png",
+      "gas": "90L",
+      "steering": "Manual",
+      "capacity": "4 People",
+      "price": "$74.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "d4bb"
+    },
+    {
+      "name": "New MG ZS",
+      "type": "SUV",
+      "img": "./assets/cars/car_new_mg_zs_platinum.png",
+      "gas": "80L",
+      "steering": "Manual",
+      "capacity": "6 People",
+      "price": "$80.00/",
+      "day": "day",
+      "discount": null,
+      "heart": false,
+      "id": "6baa"
+    }
+  ]
+}
